@@ -31,7 +31,7 @@ body {
   align-items: center;
 }
 
-.cs__logo { display: block; width: 72px; height: auto; margin-bottom: 32px; filter: invert(1); }
+.cs__logo { display: block; width: 72px; height: auto; margin-bottom: 32px; filter: brightness(0) invert(1); }
 
 .cs__title {
   font-family: 'Anton', Impact, sans-serif;
